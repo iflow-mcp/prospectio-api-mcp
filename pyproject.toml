@@ -1,5 +1,5 @@
 [project]
-name = "prospectio_api_mcp"
+name = "iflow-mcp-prospectio-api-mcp"
 version = "0.1.0"
 description = "Prospectio MCP API"
 authors = [
@@ -8,6 +8,9 @@ authors = [
 license = {text = "Apache 2.0"}
 requires-python = ">=3.12.7"
 
+[project.scripts]
+prospectio-api-mcp = "prospectio_api_mcp.main:main"
+
 [tool.pytest.ini_options]
 pythonpath = ["prospectio_api_mcp"]
 addopts = ["-v", "--tb=short"]
@@ -15,11 +18,12 @@ testpaths = ["tests"]
 asyncio_mode = "auto"
 
 [tool.poetry]
-name = "prospectio_api_mcp"
+name = "iflow-mcp-prospectio-api-mcp"
 version = "0.1.0"
 description = "Prospectio MCP API"
 authors = ["Yohan Goncalves <yohan.goncalves.pro@gmail.com>"]
 license = "Apache 2.0"
+packages = [{include = "prospectio_api_mcp"}]
 
 [tool.poetry.dependencies]
 python = "^3.12.7"

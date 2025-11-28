@@ -82,5 +82,9 @@ if AppConfig().EXPOSE == "streamable": # type: ignore
 if AppConfig().EXPOSE == "sse": # type: ignore
     app.mount(MCP_PATH, mcp_prospectio.sse_app())
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the MCP server."""
     mcp_prospectio.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
